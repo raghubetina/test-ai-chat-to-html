@@ -1,6 +1,6 @@
 GIT
   remote: https://github.com/firstdraft/ai-chat.git
-  revision: 79d05a760b72258816c821cafb75dc25322029ec
+  revision: 35d234189c50987c1ba8687a964967e5903583f8
   branch: fix-to-html-ansi-codes
   specs:
     ai-chat (0.5.1)
