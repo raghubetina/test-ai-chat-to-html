@@ -1,0 +1,27 @@
+<h1>AI Chat <code>to_html</code> Test</h1>
+
+<h2>1. Full Chat Object</h2>
+<p>Calling <code>@chat.to_html</code>:</p>
+<%= @chat.to_html %>
+
+<hr>
+
+<h2>2. Individual Messages</h2>
+<p>Iterating over <code>@chat.messages</code> and calling <code>msg.to_html</code> on each:</p>
+
+<% @chat.messages.each_with_index do |msg, i| %>
+  <h3>Message <%= i + 1 %> (role: <%= msg[:role] %>)</h3>
+  <%= msg.to_html %>
+<% end %>
+
+<hr>
+
+<h2>3. Conversation Items</h2>
+<p>Calling <code>@chat.get_items.to_html</code> (shows server-side conversation state):</p>
+<%= @chat.get_items.to_html %>
+
+<hr>
+
+<h2>4. Raw Message Data</h2>
+<p>For comparison, here's the raw <code>@chat.messages</code> array:</p>
+<pre style="background: #f5f5f5; padding: 1em; overflow-x: auto;"><%= @chat.messages.map { |m| { role: m[:role], content: m[:content] } }.inspect %></pre>
